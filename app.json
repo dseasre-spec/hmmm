@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "RemindY",
+    "slug": "remindy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#222222"
+    },
+    "scheme": "remindy",
+    "backgroundColor": "#222222",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.remindy.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#222222"
+      },
+      "package": "com.remindy.app",
+      "navigationBarColor": "#222222"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
